@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/app/release/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+
+# Firma del APK: nunca subir el KeyStore ni sus contraseñas
+*.jks
+*.keystore
+keystore.properties
+
+# Backend (Maven): base de datos H2 local y compilados
+/backend/data/
+/backend/target/
